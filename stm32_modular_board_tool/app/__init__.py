@@ -1,0 +1,1 @@
+"""PyQt application package."""

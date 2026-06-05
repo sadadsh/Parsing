@@ -1,0 +1,23 @@
+<Mcu RefName="STM32G474VETx" Family="STM32G4" Line="STM32G474" Core="Cortex-M4" Package="LQFP100" Flash="512" Ram="128">
+  <Voltage Name="VDD" Min="1.71" Typ="3.3" Max="3.6" />
+  <Pin Name="VDD" Position="32" Type="Power" />
+  <Pin Name="VSS" Position="31" Type="Power" />
+  <Pin Name="NRST" Position="14" Type="Reset">
+    <Signal Name="SYS_NRST" />
+  </Pin>
+  <Pin Name="BOOT0" Position="94" Type="Boot">
+    <Signal Name="SYS_BOOT0" />
+  </Pin>
+  <Pin Name="PA13" Position="72" Type="I/O">
+    <Signal Name="SYS_JTMS-SWDIO" />
+  </Pin>
+  <Pin Name="PA14" Position="76" Type="I/O">
+    <Signal Name="SYS_JTCK-SWCLK" />
+  </Pin>
+  <Pin Name="PA9" Position="68" Type="I/O">
+    <Signal Name="USART1_TX" />
+  </Pin>
+  <Pin Name="PA10" Position="69" Type="I/O">
+    <Signal Name="USART1_RX" />
+  </Pin>
+</Mcu>

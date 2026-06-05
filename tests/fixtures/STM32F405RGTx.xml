@@ -1,0 +1,29 @@
+<Mcu RefName="STM32F405RGTx" Family="STM32F4" Line="STM32F405" Core="Cortex-M4" Package="LQFP64" Flash="1024" Ram="192">
+  <Voltage Name="VDD" Min="1.8" Typ="3.3" Max="3.6" />
+  <Pin Name="VDD" Position="19" Type="Power" />
+  <Pin Name="VSS" Position="18" Type="Power" />
+  <Pin Name="NRST" Position="7" Type="Reset">
+    <Signal Name="SYS_NRST" />
+  </Pin>
+  <Pin Name="BOOT0" Position="60" Type="Boot">
+    <Signal Name="SYS_BOOT0" />
+  </Pin>
+  <Pin Name="PA13" Position="46" Type="I/O">
+    <Signal Name="SYS_JTMS-SWDIO" />
+  </Pin>
+  <Pin Name="PA14" Position="49" Type="I/O">
+    <Signal Name="SYS_JTCK-SWCLK" />
+  </Pin>
+  <Pin Name="PA9" Position="42" Type="I/O">
+    <Signal Name="USART1_TX" />
+  </Pin>
+  <Pin Name="PA10" Position="43" Type="I/O">
+    <Signal Name="USART1_RX" />
+  </Pin>
+  <Pin Name="PA11" Position="44" Type="I/O">
+    <Signal Name="USB_OTG_FS_DM" />
+  </Pin>
+  <Pin Name="PA12" Position="45" Type="I/O">
+    <Signal Name="USB_OTG_FS_DP" />
+  </Pin>
+</Mcu>
